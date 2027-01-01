@@ -54,6 +54,10 @@ _Screenshots coming soon._
 
 3. Log in with your role PIN, configure the menu, GST rates and printer settings, and start billing.
 
+## Development Activity
+
+This project is actively maintained with daily public contributions. Development progress is shared openly through regular commits, issues and pull requests, covering new features, refinements, bug fixes and documentation updates. This consistent activity keeps the POS reliable, up to date and continuously improving for day-to-day restaurant operations.
+
 ## Project Structure
 
 ```
