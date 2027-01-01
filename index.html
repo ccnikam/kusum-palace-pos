@@ -63,11 +63,11 @@ function totals(t){const sub=t.order.reduce((a,i)=>a+i.qty*i.price,0);const disc
 function esc(s){return String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]))}
 let pinBuf='';
 function render(){save();if(!S.logged){$('#app').innerHTML=`<div class="demo">DEMO — DUMMY DATA ONLY</div><div class="login"><div class="card" style="max-width:420px;width:100%;text-align:center">
-<h1>Quick Sync Link POS</h1><p class="muted">${esc(S.settings.shop)}<br>Enter staff PIN. Demo owner PIN: 1111</p><div class="dots">${'●'.repeat(pinBuf.length)}</div>
+<h1>Hotel Kusum Palace POS</h1><p class="muted">${esc(S.settings.shop)}<br>Enter staff PIN. Demo owner PIN: 1111</p><div class="dots">${'●'.repeat(pinBuf.length)}</div>
 <div class="pin">${[1,2,3,4,5,6,7,8,9,'C',0,'⌫'].map(n=>`<button onclick="pinKey('${n}')">${n}</button>`).join('')}</div>
 <p class="muted" id="pinMsg"></p></div></div>`;return}
 const nav=[['billing','Billing'],['kitchen','Kitchen'],['service','Service'],['tasks','Tasks'],['manage','Manage']];
-$('#app').innerHTML=`<div class="demo">DEMO — DUMMY DATA ONLY</div><header><div class="top"><div class="brand">Quick Sync Link<small>${esc(S.settings.shop)} · Offline-first POS</small></div>
+$('#app').innerHTML=`<div class="demo">DEMO — DUMMY DATA ONLY</div><header><div class="top"><div class="brand">Hotel Kusum Palace<small>${esc(S.settings.shop)} · Offline-first POS</small></div>
 <div class="syncbar">${S.settings.linked?'LINKED · '+S.waiting+' waiting':'NOT LINKED · changes only on this device'}</div>
 <button onclick="S.logged=false;pinBuf='';render()">Logout</button></div>
 <nav>${nav.map(n=>`<button class="${S.view===n[0]?'on':''}" onclick="go('${n[0]}')">${n[1]}</button>`).join('')}</nav></header>
