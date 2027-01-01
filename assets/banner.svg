@@ -1,0 +1,96 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="360" viewBox="0 0 1200 360" role="img" aria-label="Hotel Kusum Palace POS">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#052e22"/>
+      <stop offset="0.55" stop-color="#0a4a34"/>
+      <stop offset="1" stop-color="#06231b"/>
+    </linearGradient>
+    <linearGradient id="gold" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#b8860b"/>
+      <stop offset="0.5" stop-color="#f5d67b"/>
+      <stop offset="1" stop-color="#c9971f"/>
+    </linearGradient>
+    <linearGradient id="shine" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#ffffff" stop-opacity="0"/>
+      <stop offset="0.5" stop-color="#ffe9a8" stop-opacity="0.35"/>
+      <stop offset="1" stop-color="#ffffff" stop-opacity="0"/>
+    </linearGradient>
+    <style>
+      .title{font:700 58px Georgia,'Times New Roman',serif;fill:#f7e7b4;letter-spacing:1px}
+      .sub{font:600 21px Arial,Helvetica,sans-serif;fill:#d9f0e3;letter-spacing:4px}
+      .small{font:500 17px Arial,Helvetica,sans-serif;fill:#bfe3d0}
+      .tag{font:700 16px Arial,Helvetica,sans-serif;fill:#0a3d2b}
+      .card{fill:#fdfaf0;stroke:#d9b64f;stroke-width:2}
+      .line{stroke:#cbbd8f;stroke-width:5;stroke-linecap:round}
+      .fade{animation:fadeIn 1.4s ease both}
+      .fade2{animation:fadeIn 1.4s .35s ease both}
+      .float{animation:floaty 4.5s ease-in-out infinite}
+      .float2{animation:floaty 5.5s .8s ease-in-out infinite}
+      .pulse{animation:pulse 2.2s ease-in-out infinite;transform-origin:center;transform-box:fill-box}
+      .spin{animation:spin 7s linear infinite;transform-origin:center;transform-box:fill-box}
+      .dash{stroke-dasharray:7 9;animation:dashmove 1.6s linear infinite}
+      .sweep{animation:sweep 5s ease-in-out infinite}
+      .blink{animation:blink 2.4s ease-in-out infinite}
+      .grow{transform-origin:left center;transform-box:fill-box;animation:grow 3.6s ease-in-out infinite}
+      @keyframes fadeIn{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:translateY(0)}}
+      @keyframes floaty{0%,100%{transform:translateY(0)}50%{transform:translateY(-10px)}}
+      @keyframes pulse{0%,100%{opacity:.55;transform:scale(1)}50%{opacity:1;transform:scale(1.18)}}
+      @keyframes spin{to{transform:rotate(360deg)}}
+      @keyframes dashmove{to{stroke-dashoffset:-32}}
+      @keyframes sweep{0%{transform:translateX(-420px)}55%,100%{transform:translateX(1280px)}}
+      @keyframes blink{0%,100%{opacity:.35}50%{opacity:1}}
+      @keyframes grow{0%{transform:scaleX(.25)}55%,100%{transform:scaleX(1)}}
+    </style>
+  </defs>
+  <rect width="1200" height="360" rx="28" fill="url(#bg)"/>
+  <circle cx="1090" cy="-40" r="190" fill="#0f6a49" opacity="0.45"/>
+  <circle cx="80" cy="390" r="170" fill="#0f6a49" opacity="0.35"/>
+  <rect x="18" y="18" width="1164" height="324" rx="20" fill="none" stroke="url(#gold)" stroke-width="2.5"/>
+  <rect class="sweep" x="0" y="0" width="260" height="360" fill="url(#shine)" transform="skewX(-18)"/>
+  <g class="fade" transform="translate(72,58)">
+    <path d="M0 34 L14 8 L30 28 L46 2 L62 28 L78 8 L92 34 L86 52 L6 52 Z" fill="url(#gold)"/>
+    <rect x="6" y="58" width="80" height="7" rx="3.5" fill="url(#gold)"/>
+  </g>
+  <text class="title fade" x="72" y="168">Hotel Kusum Palace</text>
+  <text class="sub fade2" x="74" y="208">POINT OF SALE</text>
+  <rect class="grow" x="74" y="226" width="330" height="4" rx="2" fill="url(#gold)"/>
+  <text class="small fade2" x="74" y="262">Billing &#183; KOT &amp; Kitchen &#183; GST &#183; Khata &#183; Stock &#183; Reports</text>
+  <g class="fade2">
+    <rect x="74" y="284" width="132" height="34" rx="17" fill="url(#gold)"/>
+    <text class="tag" x="140" y="306" text-anchor="middle">BILLING</text>
+    <rect x="220" y="284" width="104" height="34" rx="17" fill="#eaf6ee"/>
+    <text class="tag" x="272" y="306" text-anchor="middle">KOT</text>
+    <rect x="338" y="284" width="132" height="34" rx="17" fill="#eaf6ee"/>
+    <text class="tag" x="404" y="306" text-anchor="middle">AUTO SYNC</text>
+  </g>
+  <g class="float">
+    <rect class="card" x="742" y="62" width="168" height="228" rx="14"/>
+    <text x="826" y="98" text-anchor="middle" font-family="Arial" font-size="17" font-weight="700" fill="#0a4a34">BILL</text>
+    <line class="line" x1="766" y1="122" x2="886" y2="122"/>
+    <line class="line" x1="766" y1="148" x2="860" y2="148"/>
+    <line class="line" x1="766" y1="174" x2="886" y2="174"/>
+    <line class="line" x1="766" y1="200" x2="838" y2="200"/>
+    <line x1="766" y1="228" x2="886" y2="228" stroke="#d9b64f" stroke-width="2" stroke-dasharray="5 5"/>
+    <text x="766" y="260" font-family="Arial" font-size="16" font-weight="700" fill="#0a4a34">TOTAL</text>
+    <text x="886" y="260" text-anchor="end" font-family="Arial" font-size="16" font-weight="700" fill="#b8860b">&#8377;</text>
+  </g>
+  <g class="float2">
+    <rect class="card" x="946" y="92" width="168" height="198" rx="14"/>
+    <rect x="946" y="92" width="168" height="42" rx="14" fill="#0a4a34"/>
+    <text x="1030" y="120" text-anchor="middle" font-family="Arial" font-size="17" font-weight="700" fill="#f5d67b">KOT &#183; T-07</text>
+    <circle class="blink" cx="972" cy="162" r="7" fill="#2e9e62"/>
+    <line class="line" x1="990" y1="162" x2="1088" y2="162"/>
+    <circle class="blink" cx="972" cy="194" r="7" fill="#d9a514" style="animation-delay:.6s"/>
+    <line class="line" x1="990" y1="194" x2="1062" y2="194"/>
+    <circle class="blink" cx="972" cy="226" r="7" fill="#c0392b" style="animation-delay:1.2s"/>
+    <line class="line" x1="990" y1="226" x2="1088" y2="226"/>
+    <text x="1030" y="268" text-anchor="middle" font-family="Arial" font-size="14" fill="#5b7267">Kitchen Display</text>
+  </g>
+  <path class="dash" d="M912 176 C 928 160, 932 160, 944 176" fill="none" stroke="#f5d67b" stroke-width="3"/>
+  <g class="spin">
+    <path d="M928 138 a17 17 0 1 1 -12 29" fill="none" stroke="#f5d67b" stroke-width="4" stroke-linecap="round"/>
+    <path d="M916 152 l1 16 15 -6 z" fill="#f5d67b"/>
+  </g>
+  <circle class="pulse" cx="928" cy="316" r="7" fill="#f5d67b"/>
+  <text x="946" y="322" font-family="Arial" font-size="15" fill="#d9f0e3">Synced</text>
+</svg>
