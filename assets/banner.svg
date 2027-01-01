@@ -47,7 +47,7 @@
   <circle cx="80" cy="390" r="170" fill="#0f6a49" opacity="0.35"/>
   <rect x="18" y="18" width="1164" height="324" rx="20" fill="none" stroke="url(#gold)" stroke-width="2.5"/>
   <rect class="sweep" x="0" y="0" width="260" height="360" fill="url(#shine)" transform="skewX(-18)"/>
-  <g class="fade" transform="translate(72,58)">
+  <g transform="translate(72,58)">
     <path d="M0 34 L14 8 L30 28 L46 2 L62 28 L78 8 L92 34 L86 52 L6 52 Z" fill="url(#gold)"/>
     <rect x="6" y="58" width="80" height="7" rx="3.5" fill="url(#gold)"/>
   </g>
