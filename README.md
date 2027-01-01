@@ -1,4 +1,4 @@
-# Hotel Kusum Palace POS
+<p align="center"><img src="assets/banner.svg" alt="Hotel Kusum Palace POS" width="100%"/></p>
 
 A point-of-sale (POS) system built for **Hotel Kusum Palace** to run day-to-day restaurant operations from a single, fast interface — billing at the counter, kitchen order tickets (KOT), customer credit (khata), stock, staff salaries and reporting.
 
