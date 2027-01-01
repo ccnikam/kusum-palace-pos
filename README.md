@@ -19,9 +19,9 @@ A point-of-sale (POS) system built for **Hotel Kusum Palace** to run day-to-day 
 
 ## Screenshots
 
-_Screenshots coming soon._
+A look at the Hotel Kusum Palace POS in daily use — from PIN login and table billing to the kitchen, stock, staff salary, reports and shift close.
 
-<!-- Placeholder: add screenshots of the billing screen, KOT/kitchen view, khata, stock and reports here. -->
+<table><tr><td align="center" width="50%"><img src="assets/screenshots/splash.jpg" alt="Splash" width="100%"/><br/><b>Splash</b></td><td align="center" width="50%"><img src="assets/screenshots/pin-login.jpg" alt="PIN Login" width="100%"/><br/><b>PIN Login</b></td></tr><tr><td align="center"><img src="assets/screenshots/billing-tables.jpg" alt="Billing Tables" width="100%"/><br/><b>Billing Tables</b></td><td align="center"><img src="assets/screenshots/kitchen.jpg" alt="Kitchen" width="100%"/><br/><b>Kitchen</b></td></tr><tr><td align="center"><img src="assets/screenshots/service.jpg" alt="Service" width="100%"/><br/><b>Service</b></td><td align="center"><img src="assets/screenshots/tasks.jpg" alt="Tasks" width="100%"/><br/><b>Tasks</b></td></tr><tr><td align="center"><img src="assets/screenshots/dashboard.jpg" alt="Dashboard" width="100%"/><br/><b>Dashboard</b></td><td align="center"><img src="assets/screenshots/stock.jpg" alt="Stock" width="100%"/><br/><b>Stock</b></td></tr><tr><td align="center"><img src="assets/screenshots/bills.jpg" alt="Bills" width="100%"/><br/><b>Bills</b></td><td align="center"><img src="assets/screenshots/customers.jpg" alt="Customers" width="100%"/><br/><b>Customers</b></td></tr><tr><td align="center"><img src="assets/screenshots/staff-salary.jpg" alt="Staff Salary" width="100%"/><br/><b>Staff Salary</b></td><td align="center"><img src="assets/screenshots/reports.jpg" alt="Reports" width="100%"/><br/><b>Reports</b></td></tr><tr><td align="center"><img src="assets/screenshots/shift-close.jpg" alt="Shift Close" width="100%"/><br/><b>Shift Close</b></td><td align="center"><img src="assets/screenshots/devices.jpg" alt="Devices" width="100%"/><br/><b>Devices</b></td></tr></table>
 
 ## Tech Stack
 
